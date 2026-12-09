@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    ports: ["8080:8000"]
+    environment:
+      APP_ENV: compose
+      REDIS_HOST: redis
+    depends_on: [redis]
+  redis:
+    image: redis:7-alpine

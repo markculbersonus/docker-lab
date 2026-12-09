@@ -1,0 +1,9 @@
+IMAGE          ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-api:v1   3889a23df157        216MB         46.4MB   U    
+
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS                    PORTS                                         NAMES
+5161e17634b3   hello-api:v1   "gunicorn -b 0.0.0.0…"   38 minutes ago   Up 38 minutes (healthy)   0.0.0.0:8080->8000/tcp, [::]:8080->8000/tcp   api
+
+{"env":"local","hits":"redis unavailable","host":"5161e17634b3"}
+
+appuser
